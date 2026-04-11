@@ -37,6 +37,31 @@ sections:
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
+  - block: skills
+    content:
+      title: Навыки
+      text: ''
+      username: me
+    design:
+      columns: '3'
+  - block: resume-experience
+    content:
+      username: me
+    design:
+      date_format: 'January 2006'
+      is_education_first: false
+  - block: resume-skills
+    content:
+      title: Skills & Hobbies
+      username: me
+  - block: resume-awards
+    content:
+      title: Awards
+      username: me
+  - block: resume-languages
+    content:
+      title: Languages
+      username: me
   - block: markdown
     content:
       title: '📚 My Research'
